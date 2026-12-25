@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Portal",
+  "description": "Mode-aware Vite Student Attendance Portal managing 55,000 indexed records with real-time sanitization, filtering, pagination, and timing budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
